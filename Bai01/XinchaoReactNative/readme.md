@@ -1,8 +1,8 @@
-Thực hành: Xin chào React Native!
+### Thực hành: Xin chào React Native!
 
 Báo cáo quy trình thực hiện và kết quả bài thực hành xây dựng ứng dụng di động đầu tiên với React Native trên nền tảng Expo Snack.
 
-1. Quy trình thực hiện
+### 1. Quy trình thực hiện
 
 Tạo tài khoản Expo:
 
@@ -28,7 +28,7 @@ Cài đặt ứng dụng Expo Go trên điện thoại cá nhân.
 
 Quét mã QR hiển thị trên giao diện Expo Snack để tải và chạy thử nghiệm trực tiếp ứng dụng trên thiết bị thật.
 
-2. Mã nguồn ứng dụng (App.js)
+### 2. Mã nguồn ứng dụng (App.js)
 
 import React from 'react';
 import { Platform, StyleSheet, Text, View } from 'react-native';
@@ -109,7 +109,7 @@ const styles = StyleSheet.create({
 });
 
 
-3. Kết quả thực hiện
+### 3. Kết quả thực hiện
 
 Trạng thái lưu trữ & chia sẻ: Dự án Xin chào React Native! đã được lưu thành công trên tài khoản Expo (expo.dev) không phát sinh lỗi biên dịch, sẵn sàng chia sẻ qua đường dẫn Snack.
 
@@ -120,4 +120,5 @@ Hiển thị giao diện trên thiết bị thật (Expo Go):
 Màn hình hiển thị nền xanh nhạt (#eef2ff) với thẻ thông tin màu trắng bo góc (borderRadius: 20), đổ bóng tương thích đa nền tảng (shadow trên iOS / elevation trên Android) nằm chính giữa màn hình.
 
 Nội dung hiển thị rõ ràng gồm nhãn REACT NATIVE, dòng chào Xin chào! Tôi là A Chiến (tên A Chiến được tô nổi bật màu xanh dương #2563eb) và dòng mô tả Đang học xây dựng ứng dụng di động với React Native. bên dưới.
-Link Snack : https://snack.expo.dev/@a-chien/xinchaoreactnative
+
+- Link Snack : https://snack.expo.dev/@a-chien/xinchaoreactnative
