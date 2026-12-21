@@ -4,7 +4,7 @@
 
 ### Nền tảng: React Native & Expo Snack (MyApp_V1)
 
-### Link ứng dụng Expo: [Điền link Expo Snack của bạn sau khi lưu dự án MyApp_V1]
+### Link ứng dụng Expo: https://snack.expo.dev/@a-chien/thiet-ke-ung-dung-ca-nhan
 
 ## 1. Ý tưởng ứng dụng
 
