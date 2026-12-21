@@ -1,16 +1,16 @@
 # SoundShelf (MyApp_V1) — Ứng dụng Nhạc & Tâm trạng Cá nhân
 
-Tác giả: A Chiến · Sinh viên
+### Tác giả: A Chiến · Sinh viên
 
-Nền tảng: React Native & Expo Snack (MyApp_V1)
+### Nền tảng: React Native & Expo Snack (MyApp_V1)
 
-Link ứng dụng Expo: [Điền link Expo Snack của bạn sau khi lưu dự án MyApp_V1]
+### Link ứng dụng Expo: [Điền link Expo Snack của bạn sau khi lưu dự án MyApp_V1]
 
-1. Ý tưởng ứng dụng
+## 1. Ý tưởng ứng dụng
 
 SoundShelf là ứng dụng kệ nhạc và trình phát cá nhân theo tâm trạng dành cho A Chiến, lấy cảm hứng từ trải nghiệm trực quan sáng màu và năng động của các nền tảng âm nhạc hiện đại (như Apple Music và SoundCloud). Thay vì chỉ lưu danh sách tĩnh, ứng dụng giúp người dùng tổ chức bản nhạc theo tâm trạng (Chill, Tập trung, Năng lượng), đánh dấu Yêu thích, tìm kiếm nhanh, thêm bài hát mới và điều khiển phát nhạc trực tiếp qua thanh Mini Player cũng như Trình phát mở rộng toàn màn hình.
 
-2. Chức năng chính
+## 2. Chức năng chính
 
 Quản lý & thêm bài hát mới: Mở/đóng bảng thêm nhạc trực tiếp ngay trên màn hình chính để nhập Tên bài hát (bắt buộc), Nghệ sĩ, Album và chọn thẻ tâm trạng; tự động gắn bảng màu chủ đạo và chuyển sang phát bài vừa thêm.
 
@@ -20,7 +20,7 @@ Yêu thích & phát/tạm dừng: Bấm vào từng bài để chọn phát ho�
 
 Mini Player & Trình phát mở rộng (Modal): Thanh trình phát nổi ở đáy màn hình hiển thị tiến độ và nút phát/tạm dừng; chạm vào để mở trình phát mở rộng với đĩa nhạc xoay mượt (Animated + Easing), nhảy mốc thời gian nhanh (15% – 90%), chuyển bài trước/sau và lưu yêu thích.
 
-3. Các component và chức năng từng component
+## 3. Các component và chức năng từng component
 
 TopBar: Hiển thị logo đa sắc SoundShelf, lời chào cá nhân (A Chiến), tổng số bản nhạc và nút + Thêm nhạc / Đóng để bật/tắt bảng nhập liệu.
 
@@ -36,7 +36,7 @@ ExpandedPlayerModal: Màn hình trình phát toàn diện dạng Modal với đ�
 
 App: Component gốc quản lý toàn bộ state (songs, currentId, isPlaying, isExpanded, selectedMood, searchText, trạng thái form), bộ đếm thời gian phát (useEffect + setInterval), logic lọc/tìm kiếm và định nghĩa StyleSheet.
 
-4. Cách chạy và kiểm tra trên Expo
+## 4. Cách chạy và kiểm tra trên Expo
 
 Mở Expo Snack, đặt tên dự án là MyApp_V1 và dán mã nguồn App.js vào trình soạn thảo.
 
