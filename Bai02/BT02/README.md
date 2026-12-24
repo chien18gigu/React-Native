@@ -2,7 +2,7 @@
 
 - **Sinh viên:** A Chiến
 - **Tên bài nộp Expo:** `LearningApp`
-- **Link ứng dụng Expo (Snack):** `[DÁN_LINK_EXPO_SNACK_CỦA_BẠN]`
+- **Link ứng dụng Expo (Snack):** (https://snack.expo.dev/@a-chien/learningapp)
 
 ## 1. Cấu trúc component
 - `Header`: Hiển thị lời chào, tên ứng dụng `LearningApp`, avatar chữ cái và thẻ thông tin sinh viên.
