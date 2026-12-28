@@ -1,1 +1,50 @@
-
+export const PRODUCTS = [
+  {
+    id: '1',
+    name: 'Bàn phím cơ Keychron K2',
+    price: '1.890.000đ',
+    category: 'Thiết bị',
+    description: 'Layout 75%, Bluetooth/USB-C, gõ êm cho lập trình.',
+    image: 'https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500',
+  },
+  {
+    id: '2',
+    name: 'Chuột công thái học Logitech',
+    price: '1.150.000đ',
+    category: 'Thiết bị',
+    description: 'Giảm mỏi cổ tay khi làm việc nhiều giờ.',
+    image: 'https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500',
+  },
+  {
+    id: '3',
+    name: 'Tai nghe chống ồn Sony',
+    price: '4.590.000đ',
+    category: 'Âm thanh',
+    description: 'Chống ồn chủ động, pin bền cho học tập và di chuyển.',
+    image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500',
+  },
+  {
+    id: '4',
+    name: 'Màn hình di động 15.6 inch',
+    price: '2.990.000đ',
+    category: 'Màn hình',
+    description: 'Mỏng nhẹ, cắm 1 dây USB-C là chạy.',
+    image: 'https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500',
+  },
+  {
+    id: '5',
+    name: 'Đèn kẹp màn hình chống chói',
+    price: '690.000đ',
+    category: 'Phụ kiện',
+    description: 'Chiếu sáng bàn phím, 3 mức điều chỉnh độ sáng.',
+    image: 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500',
+  },
+  {
+    id: '6',
+    name: 'Giá đỡ laptop nhôm',
+    price: '420.000đ',
+    category: 'Phụ kiện',
+    description: 'Tản nhiệt tốt, nâng tầm nhìn chuẩn công thái học.',
+    image: 'https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=500',
+  },
+];
